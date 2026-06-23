@@ -1,0 +1,45 @@
+{
+  "FirstName": "John",
+  "LastName": "Doe",
+  "CardDetails": {
+    "CardNumber": "1234-5678-9012-3456",
+    "ExpirationDate": "12/29",
+    "Cvc": "123"
+  },
+  "PinCode": "1234",
+  "Balances": {
+    "GEL": 1480.00,
+    "USD": 250.00,
+    "EUR": 100.00
+  },
+  "TransactionHistory": [
+    {
+      "TransactionDate": "0001-01-01T00:00:00",
+      "TransactionType": "Deposit",
+      "Currency": "GEL",
+      "Amount": 1000.00,
+      "Note": null
+    },
+    {
+      "TransactionDate": "0001-01-01T00:00:00",
+      "TransactionType": "Deposit",
+      "Currency": "GEL",
+      "Amount": 200.00,
+      "Note": null
+    },
+    {
+      "TransactionDate": "0001-01-01T00:00:00",
+      "TransactionType": "Deposit",
+      "Currency": "USD",
+      "Amount": 250.00,
+      "Note": null
+    },
+    {
+      "TransactionDate": "2026-06-23T20:28:42.3875284+04:00",
+      "TransactionType": "Withdraw",
+      "Currency": "GEL",
+      "Amount": 20,
+      "Note": null
+    }
+  ]
+}
